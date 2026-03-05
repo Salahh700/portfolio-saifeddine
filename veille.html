@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Veille Technologique - Saifeddine Hajoui</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@300;400;600;700&family=JetBrains+Mono:wght@300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="bg-grid"></div>
+    <div class="cursor-trail"></div>
+
+    <nav>
+        <div class="logo">SH</div>
+        <ul>
+            <li><a href="index.html">Accueil</a></li>
+            <li><a href="about.html">À propos</a></li>
+            <li><a href="bts-sio.html">BTS SIO</a></li>
+            <li><a href="entreprise.html">Entreprise</a></li>
+            <li><a href="E6.html">E6</a></li>
+            <li><a href="E5.html">E5</a></li>
+            <li><a href="veille.html">Veille</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="#" onclick="downloadCompetences(); return false;" class="btn-download-competences">
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                    <polyline points="7 10 12 15 17 10"></polyline>
+                    <line x1="12" y1="15" x2="12" y2="3"></line>
+                </svg>
+                Télécharger mon tableau de compétences</a>
+            </li>
+        </ul>
+    </nav>
+
+    <section id="veille">
+        <h2 class="section-title">Veille Technologique</h2>
+        <div class="veille-content reveal">
+            <h3>Les montres connectées et la sécurité en entreprise</h3>
+            <p style="color: var(--text-dim); margin-bottom: 2rem; line-height: 1.8;">
+                Cette veille technologique porte sur l'impact des montres connectées (smartwatches) dans un contexte
+                d'entreprise, en particulier les enjeux de cybersécurité liés à l'IoT, au BYOD et à l'intégration de ces
+                objets dans le système d'information. Elle s’inscrit dans la compétence BTS SIO SISR de gestion des
+                identités numériques et de contribution à la stratégie de sécurisation.
+            </p>
+
+            <div class="veille-section">
+                <h4>Fonctionnalités des montres connectées et risques associés</h4>
+                <ul>
+                    <li><strong>Extension du smartphone :</strong> appels, messages, notifications, paiements sans contact, GPS, suivi de santé.</li>
+                    <li><strong>Connexion permanente :</strong> liaison Bluetooth/Wi-Fi ou eSIM 4G/5G rendant la montre presque autonome.</li>
+                    <li><strong>Risques BYOD :</strong> affichage d’emails et de messages professionnels au poignet en cas de perte ou de vol.</li>
+                    <li><strong>Shadow IT :</strong> appareils rarement inventoriés par l’IT, donc invisibles pour la sécurité.</li>
+                    <li><strong>Vulnérabilités OS :</strong> systèmes (watchOS, Wear OS…) moins fréquemment mis à jour, exposés aux malwares et attaques réseau.</li>
+                </ul>
+            </div>
+
+            <div class="veille-section">
+                <h4>Apple Watch : étude de cas en milieu professionnel</h4>
+                <ul>
+                    <li><strong>Évolution :</strong> depuis 2014, l’Apple Watch est passée d’accessoire à véritable terminal autonome (santé, UWB, clé numérique).</li>
+                    <li><strong>Usage entreprise :</strong> déverrouillage de Mac, accès à des locaux, notifications professionnelles et MFA.</li>
+                    <li><strong>MDM (Mobile Device Management) :</strong> imposition d’un code de verrouillage, chiffrement, et effacement à distance (Remote Wipe).</li>
+                    <li><strong>Approche Zero Trust :</strong> vérification systématique de l’état de l’appareil (mise à jour, verrouillage, intégrité du système) avant tout accès.</li>
+                    <li><strong>Authentification forte :</strong> utilisation de la montre comme second facteur d’authentification, mais jamais comme facteur unique.</li>
+                </ul>
+            </div>
+
+            <div class="veille-section">
+                <h4>Enjeux SISR et recommandations</h4>
+                <ul>
+                    <li><strong>Considérer les wearables comme des postes à part entière :</strong> politiques claires de gestion des appareils et des identités.</li>
+                    <li><strong>Maîtriser la collecte de données :</strong> localisation, habitudes de déplacement, données de santé et contenus multimédia sont sensibles.</li>
+                    <li><strong>Renforcer la gouvernance BYOD :</strong> cadrer l’usage des montres personnelles dans le SI (charte, procédures, outils).</li>
+                    <li><strong>S’appuyer sur MDM et Zero Trust :</strong> centraliser le contrôle, limiter les droits et surveiller en continu la conformité des terminaux.</li>
+                </ul>
+            </div>
+
+            <p style="color: var(--text-dim); margin-top: 2rem; line-height: 1.8;">
+                <strong>Impact SISR :</strong> pour l’administrateur systèmes et réseaux, les montres connectées représentent
+                un nouveau point d’entrée potentiel pour les attaquants. Il est indispensable de les intégrer dans la
+                stratégie globale de sécurité (inventaire, MDM, Zero Trust) afin de protéger les données professionnelles
+                tout en permettant la mobilité et le confort utilisateur.
+            </p>
+
+            <div style="margin-top: 2.5rem; text-align: center;">
+                <a href="#" onclick="downloadPDF('Veille technologique.pdf'); return false;" class="tp-download">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                        <polyline points="7 10 12 15 17 10"></polyline>
+                        <line x1="12" y1="15" x2="12" y2="3"></line>
+                    </svg>
+                    Version détaillée en PDF
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 Saif Hajoui - BTS SIO SISR | Tous droits réservés</p>
+        <p style="margin-top: 1rem; font-size: 0.9rem;">Étudiant à l'IRIS Paris · En alternance chez Bergerat Monnoyeur</p>
+    </footer>
+
+    <script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
+

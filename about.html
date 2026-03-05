@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>À propos - Saifeddine Hajoui</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@300;400;600;700&family=JetBrains+Mono:wght@300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="bg-grid"></div>
+    <div class="cursor-trail"></div>
+
+    <nav>
+        <div class="logo">SH</div>
+        <ul>
+            <li><a href="index.html">Accueil</a></li>
+            <li><a href="about.html">À propos</a></li>
+            <li><a href="bts-sio.html">BTS SIO</a></li>
+            <li><a href="entreprise.html">Entreprise</a></li>
+            <li><a href="E6.html">E6</a></li>
+            <li><a href="E5.html">E5</a></li>
+            <li><a href="veille.html">Veille</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="#" onclick="downloadCompetences(); return false;" class="btn-download-competences">
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                    <polyline points="7 10 12 15 17 10"></polyline>
+                    <line x1="12" y1="15" x2="12" y2="3"></line>
+                </svg>
+                Télécharger mon tableau de compétences</a>
+            </li>
+        </ul>
+    </nav>
+
+    <section id="about">
+        <h2 class="section-title">À propos</h2>
+        <div class="about-content">
+            <div class="about-text">
+                <p>
+                    Étudiant en deuxième année de BTS SIO option SISR à l'IRIS Paris, 
+                    je me spécialise dans l'administration des systèmes et des réseaux.
+                </p>
+                <p>
+                    Mon alternance chez Bergerat Monnoyeur m'a permis de développer des compétences 
+                    solides en déploiement de parc informatique, migration de systèmes et support technique.
+                </p>
+                <p>
+                    Je suis particulièrement intéressé par les infrastructures haute disponibilité, 
+                    la sécurité réseau et l'optimisation des systèmes.
+                </p>
+            </div>
+            <div class="skills-grid">
+                <div class="skill-item">
+                    <h4>Systèmes</h4>
+                    <p>Linux (Debian), Windows Server, Active Directory, Virtualisation (VMWare)</p>
+                </div>
+                <div class="skill-item">
+                    <h4>Réseaux</h4>
+                    <p>HAProxy, Heartbeat, TCP/IP, Configuration réseau, Load Balancing</p>
+                </div>
+                <div class="skill-item">
+                    <h4>Déploiement</h4>
+                    <p>MDT, SCCM, Sysprep, PXE Boot, Migration de données</p>
+                </div>
+                <div class="skill-item">
+                    <h4>Outils ITSM</h4>
+                    <p>EasyVista, Gestion d'incidents, Support utilisateur</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="parcours">
+        <h2 class="section-title">Parcours</h2>
+        <div class="timeline">
+            <div class="timeline-item reveal">
+                <div class="timeline-content">
+                    <div class="timeline-date">Septembre 2025 - Présent</div>
+                    <h3>Alternance - Bergerat Monnoyeur</h3>
+                    <p>Technicien Support & Déploiement</p>
+                    <p style="color: var(--text-dim);">
+                        Déploiement et migration de parc PC (800+ postes), masterisation, 
+                        configuration Active Directory, support utilisateur
+                    </p>
+                </div>
+            </div>
+
+            <div class="timeline-item reveal">
+                <div class="timeline-content">
+                    <div class="timeline-date">Septembre 2024 - Juin 2026</div>
+                    <h3>BTS SIO - IRIS Paris</h3>
+                    <p>Option SISR (Solutions d'Infrastructure, Systèmes et Réseaux)</p>
+                    <p style="color: var(--text-dim);">
+                        Formation en administration système, réseaux, sécurité et virtualisation
+                    </p>
+                </div>
+            </div>
+
+            <div class="timeline-item reveal">
+                <div class="timeline-content">
+                    <div class="timeline-date">2024</div>
+                    <h3>Année de césure</h3>
+                    <p>Chauffeur-Livreur</p>
+                    <p style="color: var(--text-dim);">
+                        Développement de compétences en organisation et gestion du temps
+                    </p>
+                </div>
+            </div>
+
+            <div class="timeline-item reveal">
+                <div class="timeline-content">
+                    <div class="timeline-date">2023</div>
+                    <h3>Licence Économie et Gestion</h3>
+                    <p>Contrat étudiant - Carrefour</p>
+                    <p style="color: var(--text-dim);">
+                        Caissier - Développement de compétences relationnelles
+                    </p>
+                </div>
+            </div>
+
+            <div class="timeline-item reveal">
+                <div class="timeline-content">
+                    <div class="timeline-date">2022</div>
+                    <h3>Baccalauréat</h3>
+                    <p>Sciences Économiques et Sociales / Histoire-Géo-Science Politique</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <footer>
+        <p>&copy; 2025 Saif Hajoui - BTS SIO SISR | Tous droits réservés</p>
+        <p style="margin-top: 1rem; font-size: 0.9rem;">Étudiant à l'IRIS Paris · En alternance chez Bergerat Monnoyeur</p>
+    </footer>
+
+    <script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
+
