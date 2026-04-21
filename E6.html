@@ -24,6 +24,7 @@
             <li><a href="E6.html">E6</a></li>
             <li><a href="veille.html">Veille</a></li>
             <li><a href="contact.html">Contact</a></li>
+            <li><a href="#" onclick="downloadPDF('CV_Saifeddine_Hajoui_Licence_Reseaux_V2.pdf'); return false;" class="btn-download-competences">Télécharger mon CV</a></li>
             <li><a href="#" onclick="downloadCompetences(); return false;" class="btn-download-competences">
                 <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
                     <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
@@ -37,53 +38,31 @@
 
     <section id="projets">
         <h2 class="section-title">Épreuve E6</h2>
-        <p class="subtitle" style="text-align: center; margin-top: -2rem; margin-bottom: 3rem;">
-            Procédure Active Directory
-        </p>
-        <div class="about-content">
-            <div class="about-text">
-                <p>
-                    Cette procédure décrit la mise en place et la configuration des services d’infrastructure réseau 
-                    fondamentaux d’une entreprise : <strong>Active Directory</strong>, <strong>DHCP</strong> et <strong>DNS</strong>, 
-                    sur un serveur Windows nommé <strong>Hermes</strong>.
-                </p>
-                <p>
-                    Elle commence par la préparation du serveur (changement de nom, adresse IP statique), puis 
-                    l’installation des rôles AD DS, DNS et DHCP via le Gestionnaire de serveur. Le serveur est ensuite 
-                    promu en contrôleur de domaine pour le domaine <strong>stadiumcompany.com</strong>, avec création 
-                    de la forêt, configuration du mot de passe DSRM et des chemins par défaut.
-                </p>
-                <p>
-                    La partie DHCP détaille la création et la configuration de plusieurs étendues d’adresses IP 
-                    correspondant aux différents <strong>VLAN</strong> (Administration, Équipes, WiFi, Caméra-IP, VIP, 
-                    Fournisseurs, Restaurant, Sécurité), avec exclusions, durée de bail, passerelles, DNS et activation 
-                    des étendues.
-                </p>
-                <p>
-                    Côté DNS, la procédure vérifie la zone de recherche directe et met en place une <strong>zone de recherche inversée</strong> 
-                    pour le réseau 172.20.0.0/24, en activant les mises à jour dynamiques sécurisées.
-                </p>
-                <p>
-                    Enfin, la documentation explique l’organisation logique d’Active Directory (création d’Unités 
-                    d’Organisation par service et sous-UO pour utilisateurs, groupes et ordinateurs), ainsi que plusieurs 
-                    <strong>GPO</strong> essentielles : déploiement d’un fond d’écran commun, mappage automatique d’un lecteur réseau 
-                    partagé, restriction de l’accès au Panneau de configuration et définition du <strong>site AD Paris</strong> 
-                    avec son sous-réseau associé.
-                </p>
+        <div class="tp-grid" style="grid-template-columns: 1fr; max-width: 900px; margin: 3rem auto 0; gap: 1.25rem;">
+            <div class="tp-card reveal" style="flex-direction: row; justify-content: space-between; align-items: center; padding: 1.25rem 1.75rem;">
+                <h3 style="font-family: 'Unbounded', sans-serif; font-size: 1.05rem; color: var(--accent); margin: 0;">OCS‑GLPI</h3>
+                <a href="#" onclick="downloadPDF('E6/OCS-GLPI.pdf'); return false;" class="tp-download" style="padding: 0.6rem 1.2rem; font-size: 0.9rem;">Télécharger</a>
             </div>
-            <div class="pdf-viewer">
-                <iframe src="Procédure AD 2.pdf#view=FitH" frameborder="0"></iframe>
+
+            <div class="tp-card reveal" style="flex-direction: row; justify-content: space-between; align-items: center; padding: 1.25rem 1.75rem;">
+                <h3 style="font-family: 'Unbounded', sans-serif; font-size: 1.05rem; color: var(--accent); margin: 0;">OCS‑GLPI (version 3)</h3>
+                <a href="#" onclick="downloadPDF('E6/OCS-GLPI 3.pdf'); return false;" class="tp-download" style="padding: 0.6rem 1.2rem; font-size: 0.9rem;">Télécharger</a>
             </div>
-        </div>
-        <div style="margin-top: 2.5rem; text-align: center;">
-            <a href="#" onclick="downloadPDF('Procédure AD 2.pdf'); return false;" class="tp-download">
-                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                    <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
-                    <polyline points="7 10 12 15 17 10"></polyline>
-                    <line x1="12" y1="15" x2="12" y2="3"></line>
-                </svg>
-                Télécharger la procédure en PDF
-            </a>
+
+            <div class="tp-card reveal" style="flex-direction: row; justify-content: space-between; align-items: center; padding: 1.25rem 1.75rem;">
+                <h3 style="font-family: 'Unbounded', sans-serif; font-size: 1.05rem; color: var(--accent); margin: 0;">Procédure Active Directory</h3>
+                <a href="#" onclick="downloadPDF('E6/Procédure AD (2) 2.pdf'); return false;" class="tp-download" style="padding: 0.6rem 1.2rem; font-size: 0.9rem;">Télécharger</a>
+            </div>
+
+            <div class="tp-card reveal" style="flex-direction: row; justify-content: space-between; align-items: center; padding: 1.25rem 1.75rem;">
+                <h3 style="font-family: 'Unbounded', sans-serif; font-size: 1.05rem; color: var(--accent); margin: 0;">RP1 Saif‑3‑6</h3>
+                <a href="#" onclick="downloadPDF('E6/RP1 Saif-3-6 1.pdf'); return false;" class="tp-download" style="padding: 0.6rem 1.2rem; font-size: 0.9rem;">Télécharger</a>
+            </div>
+
+            <div class="tp-card reveal" style="flex-direction: row; justify-content: space-between; align-items: center; padding: 1.25rem 1.75rem;">
+                <h3 style="font-family: 'Unbounded', sans-serif; font-size: 1.05rem; color: var(--accent); margin: 0;">RP2 Saif‑3‑6</h3>
+                <a href="#" onclick="downloadPDF('E6/RP2 Saif-3-6 2.pdf'); return false;" class="tp-download" style="padding: 0.6rem 1.2rem; font-size: 0.9rem;">Télécharger</a>
+            </div>
         </div>
     </section>
 

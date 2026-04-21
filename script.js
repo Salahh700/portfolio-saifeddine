@@ -60,8 +60,8 @@ if (nav) {
 // Download tableau de compétences
 function downloadCompetences() {
     const link = document.createElement('a');
-    link.href = encodeURI('Tableau de compétence E4 1.pdf');
-    link.download = 'Tableau de compétence E4 1.pdf';
+    link.href = encodeURI('tableausynthese.pdf');
+    link.download = 'tableausynthese.pdf';
     document.body.appendChild(link);
     link.click();
     document.body.removeChild(link);

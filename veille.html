@@ -24,6 +24,7 @@
             <li><a href="E6.html">E6</a></li>
             <li><a href="veille.html">Veille</a></li>
             <li><a href="contact.html">Contact</a></li>
+            <li><a href="#" onclick="downloadPDF('CV_Saifeddine_Hajoui_Licence_Reseaux_V2.pdf'); return false;" class="btn-download-competences">Télécharger mon CV</a></li>
             <li><a href="#" onclick="downloadCompetences(); return false;" class="btn-download-competences">
                 <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
                     <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
@@ -38,63 +39,50 @@
     <section id="veille">
         <h2 class="section-title">Veille Technologique</h2>
         <div class="veille-content reveal">
-            <h3>Les montres connectées et la sécurité en entreprise</h3>
-            <p style="color: var(--text-dim); margin-bottom: 2rem; line-height: 1.8;">
-                Cette veille technologique porte sur l'impact des montres connectées (smartwatches) dans un contexte
-                d'entreprise, en particulier les enjeux de cybersécurité liés à l'IoT, au BYOD et à l'intégration de ces
-                objets dans le système d'information. Elle s’inscrit dans la compétence BTS SIO SISR de gestion des
-                identités numériques et de contribution à la stratégie de sécurisation.
+            <h3>Veille : Sécurité des Montres Connectées en Entreprise</h3>
+            <p style="color: var(--text-dim); margin-bottom: 1.25rem; line-height: 1.8;">
+                Hajoui Saifeddine | Bergerat Monnoyeur | Compétence SISR
             </p>
 
             <div class="veille-section">
-                <h4>Fonctionnalités des montres connectées et risques associés</h4>
+                <h4>1. Enjeux et Risques (IoT &amp; BYOD)</h4>
+                <p style="color: var(--text-dim); margin-bottom: 1rem; line-height: 1.8;">
+                    L'usage pro des smartwatches crée de nouveaux vecteurs d'attaque souvent ignorés (Shadow IT) :
+                </p>
                 <ul>
-                    <li><strong>Extension du smartphone :</strong> appels, messages, notifications, paiements sans contact, GPS, suivi de santé.</li>
-                    <li><strong>Connexion permanente :</strong> liaison Bluetooth/Wi-Fi ou eSIM 4G/5G rendant la montre presque autonome.</li>
-                    <li><strong>Risques BYOD :</strong> affichage d’emails et de messages professionnels au poignet en cas de perte ou de vol.</li>
-                    <li><strong>Shadow IT :</strong> appareils rarement inventoriés par l’IT, donc invisibles pour la sécurité.</li>
-                    <li><strong>Vulnérabilités OS :</strong> systèmes (watchOS, Wear OS…) moins fréquemment mis à jour, exposés aux malwares et attaques réseau.</li>
+                    <li><strong>Exfiltration :</strong> accès aux emails et notifications pro au poignet.</li>
+                    <li><strong>Connectivité :</strong> Bluetooth/4G contournant les barrières réseau classiques.</li>
+                    <li><strong>Vulnérabilités :</strong> systèmes (watchOS/Wear OS) moins souvent mis à jour que les PC.</li>
                 </ul>
             </div>
 
             <div class="veille-section">
-                <h4>Apple Watch : étude de cas en milieu professionnel</h4>
+                <h4>2. Étude de cas : Apple Watch &amp; Mobilité</h4>
+                <p style="color: var(--text-dim); margin-bottom: 1rem; line-height: 1.8;">
+                    L'évolution vers un terminal autonome impose des mesures de contrôle strictes :
+                </p>
                 <ul>
-                    <li><strong>Évolution :</strong> depuis 2014, l’Apple Watch est passée d’accessoire à véritable terminal autonome (santé, UWB, clé numérique).</li>
-                    <li><strong>Usage entreprise :</strong> déverrouillage de Mac, accès à des locaux, notifications professionnelles et MFA.</li>
-                    <li><strong>MDM (Mobile Device Management) :</strong> imposition d’un code de verrouillage, chiffrement, et effacement à distance (Remote Wipe).</li>
-                    <li><strong>Approche Zero Trust :</strong> vérification systématique de l’état de l’appareil (mise à jour, verrouillage, intégrité du système) avant tout accès.</li>
-                    <li><strong>Authentification forte :</strong> utilisation de la montre comme second facteur d’authentification, mais jamais comme facteur unique.</li>
+                    <li><strong>Gestion MDM :</strong> verrouillage obligatoire, chiffrement et effacement à distance (Remote Wipe).</li>
+                    <li><strong>Authentification :</strong> utilisée comme second facteur (MFA), mais jamais comme facteur unique.</li>
+                    <li><strong>Modèle Zero Trust :</strong> vérification de l'intégrité de la montre avant tout accès aux ressources du SI.</li>
                 </ul>
             </div>
 
             <div class="veille-section">
-                <h4>Enjeux SISR et recommandations</h4>
+                <h4>3. Recommandations SISR</h4>
+                <p style="color: var(--text-dim); margin-bottom: 1rem; line-height: 1.8;">
+                    L'administrateur doit traiter la montre comme un poste de travail à part entière :
+                </p>
                 <ul>
-                    <li><strong>Considérer les wearables comme des postes à part entière :</strong> politiques claires de gestion des appareils et des identités.</li>
-                    <li><strong>Maîtriser la collecte de données :</strong> localisation, habitudes de déplacement, données de santé et contenus multimédia sont sensibles.</li>
-                    <li><strong>Renforcer la gouvernance BYOD :</strong> cadrer l’usage des montres personnelles dans le SI (charte, procédures, outils).</li>
-                    <li><strong>S’appuyer sur MDM et Zero Trust :</strong> centraliser le contrôle, limiter les droits et surveiller en continu la conformité des terminaux.</li>
+                    <li><strong>Gouvernance :</strong> intégrer les wearables dans la charte informatique et l'inventaire de sécurité.</li>
+                    <li><strong>Protection des données :</strong> encadrer la collecte de données sensibles (géolocalisation, santé).</li>
+                    <li><strong>Conformité :</strong> centraliser le contrôle via le MDM pour limiter les accès selon l'état de l'appareil.</li>
                 </ul>
             </div>
 
             <p style="color: var(--text-dim); margin-top: 2rem; line-height: 1.8;">
-                <strong>Impact SISR :</strong> pour l’administrateur systèmes et réseaux, les montres connectées représentent
-                un nouveau point d’entrée potentiel pour les attaquants. Il est indispensable de les intégrer dans la
-                stratégie globale de sécurité (inventaire, MDM, Zero Trust) afin de protéger les données professionnelles
-                tout en permettant la mobilité et le confort utilisateur.
+                <strong>Synthèse :</strong> La montre connectée est un point d'entrée potentiel qu'il faut impérativement intégrer à la stratégie globale de sécurité (MDM, Zero Trust) pour protéger les données de l'entreprise.
             </p>
-
-            <div style="margin-top: 2.5rem; text-align: center;">
-                <a href="#" onclick="downloadPDF('Veille technologique.pdf'); return false;" class="tp-download">
-                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                        <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
-                        <polyline points="7 10 12 15 17 10"></polyline>
-                        <line x1="12" y1="15" x2="12" y2="3"></line>
-                    </svg>
-                    Version détaillée en PDF
-                </a>
-            </div>
         </div>
     </section>
 
