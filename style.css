@@ -479,6 +479,55 @@ section {
     stroke: var(--primary);
 }
 
+/* E5 — liste PDF compacte (3–4 par ligne), sans aperçu intégré */
+#tp .e5-docs-grid {
+    display: grid;
+    /* ~3–4 cartes par ligne sur desktop (min ~260px par colonne) */
+    grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+    gap: 1rem;
+    max-width: 1280px;
+    margin: 0 auto 3rem;
+    margin-top: 0;
+}
+
+#tp .e5-docs-grid .tp-card:hover {
+    transform: translateY(-4px);
+}
+
+#tp .e5-docs-grid .tp-header {
+    padding: 0.65rem 0.9rem;
+}
+
+#tp .e5-docs-grid .tp-header h3 {
+    font-size: 0.85rem;
+    line-height: 1.35;
+    word-break: break-word;
+}
+
+#tp .e5-docs-grid .tp-footer {
+    padding: 0.5rem 0.65rem;
+}
+
+#tp .e5-docs-grid .tp-download {
+    padding: 0.45rem 0.75rem;
+    font-size: 0.78rem;
+    width: 100%;
+    justify-content: center;
+    box-sizing: border-box;
+}
+
+#tp .e5-docs-grid .tp-download svg {
+    width: 14px;
+    height: 14px;
+}
+
+#tp .e5-tableau-section {
+    grid-template-columns: 1fr;
+    max-width: 1000px;
+    margin: 0 auto 3rem;
+    gap: 1.5rem;
+}
+
 /* Veille Section */
 .veille-content {
     background: var(--secondary);
@@ -670,6 +719,10 @@ footer {
     }
 
     .tp-grid {
+        grid-template-columns: 1fr;
+    }
+
+    #tp .e5-docs-grid {
         grid-template-columns: 1fr;
     }
 

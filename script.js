@@ -3,7 +3,8 @@ function downloadPDF(filename) {
     const link = document.createElement('a');
     // Fichier servi depuis le même dossier que les pages (XAMPP /htdocs/portfolioSaif)
     link.href = encodeURI(filename);
-    link.download = filename;
+    const normalized = filename.replace(/\\/g, '/');
+    link.download = normalized.split('/').pop() || normalized;
     document.body.appendChild(link);
     link.click();
     document.body.removeChild(link);
