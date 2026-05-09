@@ -61,8 +61,8 @@ if (nav) {
 // Download tableau de compétences
 function downloadCompetences() {
     const link = document.createElement('a');
-    link.href = encodeURI('tableausynthese.pdf');
-    link.download = 'tableausynthese.pdf';
+    link.href = encodeURI('tableau de synthese.pdf');
+    link.download = 'tableau de synthese.pdf';
     document.body.appendChild(link);
     link.click();
     document.body.removeChild(link);
